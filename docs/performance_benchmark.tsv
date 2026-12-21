@@ -1,0 +1,2 @@
+Dataset	Input_Reads	BAM_Size_MB	Reference_Sequences	Organisms	Elapsed_Seconds	Max_RSS_Bytes
+ZymoBIOMICS	100000	11	7218	10	55.95	479444992

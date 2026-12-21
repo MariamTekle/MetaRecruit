@@ -1,0 +1,3 @@
+Aligner	Primary_Alignments	Soft_Clipped_Alignments	Soft_Clipped_Bases	Mean_Identity_Percent
+BWA-MEM	25899	15094	586805	93.30
+Bowtie2	10814	0	0	94.70

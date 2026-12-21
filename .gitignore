@@ -74,3 +74,6 @@ src/metarecruit_validated.py
 # Superseded example files
 examples/demo_example_*.bam
 examples/demo_example_*.bam.bai
+
+# Local reference-bias experiment files
+data/reference_bias_experiment/
