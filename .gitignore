@@ -1,0 +1,76 @@
+# ========================================== 
+# MetaRecruit Git Ignore Configuration 
+# ========================================== 
+# Python cache and compiled files 
+__pycache__/ 
+*.py[cod] 
+*.pyo 
+.pytest_cache/ 
+.mypy_cache/ 
+# Python virtual environments 
+.venv/ 
+venv/ 
+env/ 
+ENV/ 
+conda-meta/ 
+# macOS files 
+.DS_Store 
+.AppleDouble 
+.LSOverride 
+._* 
+# Editor and temporary files 
+*.swp 
+*.swo 
+*~ 
+*.tmp 
+*.log 
+# Large sequencing files 
+*.bam 
+*.bai 
+*.sam 
+*.cram 
+*.crai 
+*.fastq 
+*.fastq.gz 
+*.fq 
+*.fq.gz 
+# Large reference sequence files 
+*.fasta 
+*.fasta.gz 
+*.fa 
+*.fa.gz 
+*.fna 
+*.fna.gz 
+# Bowtie2 index files 
+*.bt2 
+*.bt2l 
+# Downloaded archives 
+*.zip 
+*.tar 
+*.tar.gz 
+*.tgz 
+# Generated analysis outputs 
+results/ 
+# Local biological datasets 
+data/zymo_alignment/ 
+data/zymo_reference/ 
+# Installed-package snapshot 
+docs/metarecruit_installed_packages.txt 
+# Keep example data explicitly 
+!examples/ 
+!examples/** 
+ 
+
+# Include validated demonstration example
+!examples/demo_balanced_sorted.bam
+!examples/demo_balanced_sorted.bam.bai
+
+# Development backups
+src/metarecruit_backup.py
+src/metarecruit_before_*.py
+src/metarecruit_duplicate_backup.py
+src/metarecruit_validated.py
+
+# Superseded example files
+examples/demo_example_*.bam
+examples/demo_example_*.bam.bai

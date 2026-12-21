@@ -1,0 +1,11 @@
+Organism	Mapped_Alignments	Relative_Recruitment_Percent	Reference_Positions	Covered_Positions	Coverage_Breadth_Percent	Mean_Depth	Mean_Percent_Identity	Alignments_With_Identity	Alignments_Missing_Identity
+Bacillus_subtilis	10500	11.62	4045677	1299940	32.13	0.39	98.54	10500	0
+Cryptococcus_neoformans	1231	1.36	29176277	182766	0.63	0.01	98.07	1231	0
+Enterococcus_faecalis	10712	11.86	2845392	1203584	42.3	0.57	98.6	10712	0
+Escherichia_coli	11243	12.44	4875441	1417499	29.07	0.35	98.35	11243	0
+Lactobacillus_fermentum	9318	10.31	1905333	942118	49.45	0.73	98.23	9318	0
+Listeria_monocytogenes	10251	11.35	2992342	1184723	39.59	0.51	98.76	10251	0
+Pseudomonas_aeruginosa	14242	15.76	6792330	1827867	26.91	0.31	98.05	14242	0
+Saccharomyces_cerevisiae	1403	1.55	12843354	203457	1.58	0.02	98.3	1403	0
+Salmonella_enterica	11589	12.83	4809318	1449888	30.15	0.36	98.32	11589	0
+Staphylococcus_aureus	9859	10.91	2730326	1050505	38.48	0.54	98.67	9859	0

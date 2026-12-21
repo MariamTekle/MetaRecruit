@@ -1,0 +1,5 @@
+Organism	Mapped_Alignments	Relative_Recruitment_Percent	Reference_Positions	Covered_Positions	Coverage_Breadth_Percent	Mean_Depth	Mean_Percent_Identity	Alignments_With_Identity	Alignments_Missing_Identity
+Reference_Group_A	79282	19.95	4000000	3784682	94.62	2.97	99.75	79282	0
+Reference_Group_B	137680	34.64	7000000	6600808	94.3	2.95	99.74	137680	0
+Reference_Group_C	178434	44.9	9000000	8472818	94.14	2.97	99.74	178434	0
+Reference_Group_D	2034	0.51	10000	9965	99.65	30.51	99.74	2034	0

@@ -1,0 +1,11 @@
+name: metarecruit 
+channels: 
+  - conda-forge 
+  - bioconda 
+dependencies: 
+  - python=3.11 
+  - pysam=0.24.1 
+  - pandas=3.1 
+  - matplotlib=3.11 
+  - samtools=1.25 
+ 
